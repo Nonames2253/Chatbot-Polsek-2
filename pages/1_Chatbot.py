@@ -86,9 +86,9 @@ for msg in st.session_state.chat_history:
     if msg.get("role") == "assistant":
         action = msg.get("action")
         url = msg.get("source_url")
-        if url:
+        if isinstance(url, str) and url.strip().lower().startswith(("https://", "http://")):
             st.markdown('<div class="chat-action-row">', unsafe_allow_html=True)
-            st.link_button("Lihat rujukan resmi", url)
+            st.link_button("Lihat rujukan resmi", url.strip())
             st.markdown('</div>', unsafe_allow_html=True)
         if action == "dumas":
             buttons = st.columns(2)
