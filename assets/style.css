@@ -1,6 +1,6 @@
 html, body, [class*="css"] { font-family: Arial, Helvetica, sans-serif; }
 .stApp { background: #f5f7fa; }
-.block-container { max-width: 1180px; padding-top: 2.2rem; padding-bottom: 2rem; }
+.block-container { max-width: 1180px; padding-top: 4rem; padding-bottom: 2rem; }
 .site-header { display:flex; align-items:center; gap:14px; margin-bottom:22px; }
 .brand-mark { width:54px; height:54px; flex:0 0 54px; border-radius:14px; background:#16365c; color:white; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:800; letter-spacing:1px; }
 .brand-title { font-size:18px; font-weight:750; color:#18324f; }
@@ -19,7 +19,7 @@ html, body, [class*="css"] { font-family: Arial, Helvetica, sans-serif; }
 .page-heading p { color:#64748b; margin-top:0; }
 .notice { background:#fff8e8; border-left:4px solid #d89a27; color:#5d4a27; border-radius:8px; padding:16px 18px; margin-top:22px; line-height:1.6; font-size:13px; }
 .footer { border-top:1px solid #dce3eb; margin-top:35px; padding-top:16px; color:#788697; text-align:center; font-size:12px; }
-@media (max-width:640px) { .block-container { padding-left:1rem; padding-right:1rem; padding-top:3.5rem !important; } .site-header { margin-top:.4rem; } .hero { padding:25px 20px; border-radius:14px; } .hero p { font-size:14px; } .brand-title { font-size:16px; } .service-card,.info-panel { min-height:auto; padding:18px; } h1 { line-height:1.2; } .stButton button,.stLinkButton a { width:100%; } }
+@media (max-width:640px) { .block-container { padding-left:1rem; padding-right:1rem; padding-top:4rem !important; } .site-header { margin-top:.0.5rem; margin-bottom: 22px; } .hero { padding:25px 20px; border-radius:14px; } .hero p { font-size:14px; } .brand-title { font-size:16px; } .service-card,.info-panel { min-height:auto; padding:18px; } h1 { line-height:1.2; } .stButton button,.stLinkButton a { width:100%; } }
 
 
 /* Chat interface: WhatsApp / ChatGPT-like right-left bubbles */
