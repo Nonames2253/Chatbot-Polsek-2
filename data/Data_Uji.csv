@@ -1,0 +1,261 @@
+﻿ID,Pertanyaan,Intent,Subtopik
+SYARAT_SIM_BARU-13,Bisa jelaskan alur membuat SIM baru dari awal sampai selesai?,sim,syarat_sim_baru
+SYARAT_SIM_BARU-14,Dokumen atau informasi apa yang dibutuhkan ketika membuat SIM baru?,sim,syarat_sim_baru
+SYARAT_SIM_BARU-15,Saya masih bingung soal membuat SIM baru; mohon jelaskan dengan bahasa yang mudah dipahami.,sim,syarat_sim_baru
+SYARAT_SIM_BARU-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk membuat SIM baru?",sim,syarat_sim_baru
+SIM_BARU_ONLINE-13,Bisa jelaskan alur mendaftar SIM baru melalui aplikasi Digital Korlantas dari awal sampai selesai?,sim,sim_baru_online
+SIM_BARU_ONLINE-14,Dokumen atau informasi apa yang dibutuhkan ketika mendaftar SIM baru melalui aplikasi Digital Korlantas?,sim,sim_baru_online
+SIM_BARU_ONLINE-15,Saya masih bingung soal mendaftar SIM baru melalui aplikasi Digital Korlantas; mohon jelaskan dengan bahasa yang mudah dipahami.,sim,sim_baru_online
+SIM_BARU_ONLINE-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk mendaftar SIM baru melalui aplikasi Digital Korlantas?",sim,sim_baru_online
+SIM_PERPANJANGAN-13,Bisa jelaskan alur memperpanjang SIM yang masih berlaku dari awal sampai selesai?,sim,sim_perpanjangan
+SIM_PERPANJANGAN-14,Dokumen atau informasi apa yang dibutuhkan ketika memperpanjang SIM yang masih berlaku?,sim,sim_perpanjangan
+SIM_PERPANJANGAN-15,Saya masih bingung soal memperpanjang SIM yang masih berlaku; mohon jelaskan dengan bahasa yang mudah dipahami.,sim,sim_perpanjangan
+SIM_PERPANJANGAN-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk memperpanjang SIM yang masih berlaku?",sim,sim_perpanjangan
+SIM_GOLONGAN_USIA-13,Apakah ada ketentuan khusus bagi pemohon yang ingin memilih golongan SIM sesuai kendaraan dan usia pemohon?,sim,sim_golongan_usia
+SIM_GOLONGAN_USIA-14,Tolong pandu saya agar tidak salah ketika memilih golongan SIM sesuai kendaraan dan usia pemohon.,sim,sim_golongan_usia
+SIM_GOLONGAN_USIA-15,Saya butuh penjelasan praktis tentang memilih golongan SIM sesuai kendaraan dan usia pemohon; bisa dibantu?,sim,sim_golongan_usia
+SIM_GOLONGAN_USIA-16,Bagaimana memastikan memilih golongan SIM sesuai kendaraan dan usia pemohon dilakukan melalui prosedur resmi?,sim,sim_golongan_usia
+SIM_KESEHATAN_PSIKOLOGI-13,Apakah ada ketentuan khusus bagi pemohon yang ingin menjalani pemeriksaan kesehatan jasmani dan psikologi untuk SIM?,sim,sim_kesehatan_psikologi
+SIM_KESEHATAN_PSIKOLOGI-14,Tolong pandu saya agar tidak salah ketika menjalani pemeriksaan kesehatan jasmani dan psikologi untuk SIM.,sim,sim_kesehatan_psikologi
+SIM_KESEHATAN_PSIKOLOGI-15,Saya butuh penjelasan praktis tentang menjalani pemeriksaan kesehatan jasmani dan psikologi untuk SIM; bisa dibantu?,sim,sim_kesehatan_psikologi
+SIM_KESEHATAN_PSIKOLOGI-16,Bagaimana memastikan menjalani pemeriksaan kesehatan jasmani dan psikologi untuk SIM dilakukan melalui prosedur resmi?,sim,sim_kesehatan_psikologi
+SIM_UJIAN-13,Bisa jelaskan alur mengikuti ujian teori dan praktik SIM dari awal sampai selesai?,sim,sim_ujian
+SIM_UJIAN-14,Dokumen atau informasi apa yang dibutuhkan ketika mengikuti ujian teori dan praktik SIM?,sim,sim_ujian
+SIM_UJIAN-15,Saya masih bingung soal mengikuti ujian teori dan praktik SIM; mohon jelaskan dengan bahasa yang mudah dipahami.,sim,sim_ujian
+SIM_UJIAN-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk mengikuti ujian teori dan praktik SIM?",sim,sim_ujian
+SIM_BIAYA-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengetahui biaya resmi pembuatan atau perpanjangan SIM?,sim,sim_biaya
+SIM_BIAYA-14,Tolong pandu saya agar tidak salah ketika mengetahui biaya resmi pembuatan atau perpanjangan SIM.,sim,sim_biaya
+SIM_BIAYA-15,Saya butuh penjelasan praktis tentang mengetahui biaya resmi pembuatan atau perpanjangan SIM; bisa dibantu?,sim,sim_biaya
+SIM_BIAYA-16,Bagaimana memastikan mengetahui biaya resmi pembuatan atau perpanjangan SIM dilakukan melalui prosedur resmi?,sim,sim_biaya
+SIM_RUSAK-13,"Apakah ada ketentuan khusus bagi pemohon yang ingin mengurus penggantian SIM yang rusak, patah, atau tidak terbaca?",sim,sim_rusak
+SIM_RUSAK-14,"Tolong pandu saya agar tidak salah ketika mengurus penggantian SIM yang rusak, patah, atau tidak terbaca.",sim,sim_rusak
+SIM_RUSAK-15,"Saya butuh penjelasan praktis tentang mengurus penggantian SIM yang rusak, patah, atau tidak terbaca; bisa dibantu?",sim,sim_rusak
+SIM_RUSAK-16,"Bagaimana memastikan mengurus penggantian SIM yang rusak, patah, atau tidak terbaca dilakukan melalui prosedur resmi?",sim,sim_rusak
+SIM_MASA_BERLAKU-13,Bisa jelaskan alur memeriksa masa berlaku SIM dan menentukan waktu perpanjangan dari awal sampai selesai?,sim,sim_masa_berlaku
+SIM_MASA_BERLAKU-14,Dokumen atau informasi apa yang dibutuhkan ketika memeriksa masa berlaku SIM dan menentukan waktu perpanjangan?,sim,sim_masa_berlaku
+SIM_MASA_BERLAKU-15,Saya masih bingung soal memeriksa masa berlaku SIM dan menentukan waktu perpanjangan; mohon jelaskan dengan bahasa yang mudah dipahami.,sim,sim_masa_berlaku
+SIM_MASA_BERLAKU-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk memeriksa masa berlaku SIM dan menentukan waktu perpanjangan?",sim,sim_masa_berlaku
+SIM_DIGITAL-13,Apakah ada ketentuan khusus bagi pemohon yang ingin melihat SIM digital melalui aplikasi Digital Korlantas?,sim,sim_digital
+SIM_DIGITAL-14,Tolong pandu saya agar tidak salah ketika melihat SIM digital melalui aplikasi Digital Korlantas.,sim,sim_digital
+SIM_DIGITAL-15,Saya butuh penjelasan praktis tentang melihat SIM digital melalui aplikasi Digital Korlantas; bisa dibantu?,sim,sim_digital
+SIM_DIGITAL-16,Bagaimana memastikan melihat SIM digital melalui aplikasi Digital Korlantas dilakukan melalui prosedur resmi?,sim,sim_digital
+SIM_LOKASI_SATPAS-13,Apakah ada ketentuan khusus bagi pemohon yang ingin menentukan SATPAS yang berwenang untuk pengurusan SIM?,sim,sim_lokasi_satpas
+SIM_LOKASI_SATPAS-14,Tolong pandu saya agar tidak salah ketika menentukan SATPAS yang berwenang untuk pengurusan SIM.,sim,sim_lokasi_satpas
+SIM_LOKASI_SATPAS-15,Saya butuh penjelasan praktis tentang menentukan SATPAS yang berwenang untuk pengurusan SIM; bisa dibantu?,sim,sim_lokasi_satpas
+SIM_LOKASI_SATPAS-16,Bagaimana memastikan menentukan SATPAS yang berwenang untuk pengurusan SIM dilakukan melalui prosedur resmi?,sim,sim_lokasi_satpas
+SIM_TIDAK_LULUS-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengurus jadwal ujian ulang setelah belum lulus ujian SIM?,sim,sim_tidak_lulus
+SIM_TIDAK_LULUS-14,Tolong pandu saya agar tidak salah ketika mengurus jadwal ujian ulang setelah belum lulus ujian SIM.,sim,sim_tidak_lulus
+SIM_TIDAK_LULUS-15,Saya butuh penjelasan praktis tentang mengurus jadwal ujian ulang setelah belum lulus ujian SIM; bisa dibantu?,sim,sim_tidak_lulus
+SIM_TIDAK_LULUS-16,Bagaimana memastikan mengurus jadwal ujian ulang setelah belum lulus ujian SIM dilakukan melalui prosedur resmi?,sim,sim_tidak_lulus
+SIM_GAGAL_APLIKASI-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengatasi kendala pendaftaran SIM di aplikasi Digital Korlantas?,sim,sim_gagal_aplikasi
+SIM_GAGAL_APLIKASI-14,Tolong pandu saya agar tidak salah ketika mengatasi kendala pendaftaran SIM di aplikasi Digital Korlantas.,sim,sim_gagal_aplikasi
+SIM_GAGAL_APLIKASI-15,Saya butuh penjelasan praktis tentang mengatasi kendala pendaftaran SIM di aplikasi Digital Korlantas; bisa dibantu?,sim,sim_gagal_aplikasi
+SIM_GAGAL_APLIKASI-16,Bagaimana memastikan mengatasi kendala pendaftaran SIM di aplikasi Digital Korlantas dilakukan melalui prosedur resmi?,sim,sim_gagal_aplikasi
+SKCK_SYARAT-13,Bisa jelaskan alur menyiapkan persyaratan permohonan SKCK untuk WNI dari awal sampai selesai?,skck,skck_syarat
+SKCK_SYARAT-14,Dokumen atau informasi apa yang dibutuhkan ketika menyiapkan persyaratan permohonan SKCK untuk WNI?,skck,skck_syarat
+SKCK_SYARAT-15,Saya masih bingung soal menyiapkan persyaratan permohonan SKCK untuk WNI; mohon jelaskan dengan bahasa yang mudah dipahami.,skck,skck_syarat
+SKCK_SYARAT-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk menyiapkan persyaratan permohonan SKCK untuk WNI?",skck,skck_syarat
+SKCK_ONLINE_SUPERAPP-13,Bisa jelaskan alur mengajukan SKCK melalui fitur SKCK di Polri Super App dari awal sampai selesai?,skck,skck_online_superapp
+SKCK_ONLINE_SUPERAPP-14,Dokumen atau informasi apa yang dibutuhkan ketika mengajukan SKCK melalui fitur SKCK di Polri Super App?,skck,skck_online_superapp
+SKCK_ONLINE_SUPERAPP-15,Saya masih bingung soal mengajukan SKCK melalui fitur SKCK di Polri Super App; mohon jelaskan dengan bahasa yang mudah dipahami.,skck,skck_online_superapp
+SKCK_ONLINE_SUPERAPP-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk mengajukan SKCK melalui fitur SKCK di Polri Super App?",skck,skck_online_superapp
+SKCK_JKN-13,Bisa jelaskan alur memastikan status JKN atau BPJS Kesehatan untuk permohonan SKCK dari awal sampai selesai?,skck,skck_jkn
+SKCK_JKN-14,Dokumen atau informasi apa yang dibutuhkan ketika memastikan status JKN atau BPJS Kesehatan untuk permohonan SKCK?,skck,skck_jkn
+SKCK_JKN-15,Saya masih bingung soal memastikan status JKN atau BPJS Kesehatan untuk permohonan SKCK; mohon jelaskan dengan bahasa yang mudah dipahami.,skck,skck_jkn
+SKCK_JKN-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk memastikan status JKN atau BPJS Kesehatan untuk permohonan SKCK?",skck,skck_jkn
+SKCK_BIAYA_MASA-13,Bisa jelaskan alur mengetahui biaya resmi dan masa berlaku SKCK dari awal sampai selesai?,skck,skck_biaya_masa
+SKCK_BIAYA_MASA-14,Dokumen atau informasi apa yang dibutuhkan ketika mengetahui biaya resmi dan masa berlaku SKCK?,skck,skck_biaya_masa
+SKCK_BIAYA_MASA-15,Saya masih bingung soal mengetahui biaya resmi dan masa berlaku SKCK; mohon jelaskan dengan bahasa yang mudah dipahami.,skck,skck_biaya_masa
+SKCK_BIAYA_MASA-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk mengetahui biaya resmi dan masa berlaku SKCK?",skck,skck_biaya_masa
+SKCK_FOTO_DOKUMEN-13,Bisa jelaskan alur menyiapkan pasfoto dan dokumen pendukung SKCK dari awal sampai selesai?,skck,skck_foto_dokumen
+SKCK_FOTO_DOKUMEN-14,Dokumen atau informasi apa yang dibutuhkan ketika menyiapkan pasfoto dan dokumen pendukung SKCK?,skck,skck_foto_dokumen
+SKCK_FOTO_DOKUMEN-15,Saya masih bingung soal menyiapkan pasfoto dan dokumen pendukung SKCK; mohon jelaskan dengan bahasa yang mudah dipahami.,skck,skck_foto_dokumen
+SKCK_FOTO_DOKUMEN-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk menyiapkan pasfoto dan dokumen pendukung SKCK?",skck,skck_foto_dokumen
+SKCK_TUJUAN-13,Apakah ada ketentuan khusus bagi pemohon yang ingin memilih tujuan penerbitan SKCK yang sesuai kebutuhan?,skck,skck_tujuan
+SKCK_TUJUAN-14,Tolong pandu saya agar tidak salah ketika memilih tujuan penerbitan SKCK yang sesuai kebutuhan.,skck,skck_tujuan
+SKCK_TUJUAN-15,Saya butuh penjelasan praktis tentang memilih tujuan penerbitan SKCK yang sesuai kebutuhan; bisa dibantu?,skck,skck_tujuan
+SKCK_TUJUAN-16,Bagaimana memastikan memilih tujuan penerbitan SKCK yang sesuai kebutuhan dilakukan melalui prosedur resmi?,skck,skck_tujuan
+SKCK_LOKASI-13,Apakah ada ketentuan khusus bagi pemohon yang ingin memilih lokasi dan tanggal penerbitan atau pengambilan SKCK?,skck,skck_lokasi
+SKCK_LOKASI-14,Tolong pandu saya agar tidak salah ketika memilih lokasi dan tanggal penerbitan atau pengambilan SKCK.,skck,skck_lokasi
+SKCK_LOKASI-15,Saya butuh penjelasan praktis tentang memilih lokasi dan tanggal penerbitan atau pengambilan SKCK; bisa dibantu?,skck,skck_lokasi
+SKCK_LOKASI-16,Bagaimana memastikan memilih lokasi dan tanggal penerbitan atau pengambilan SKCK dilakukan melalui prosedur resmi?,skck,skck_lokasi
+SKCK_PENGAMBILAN-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengambil atau mencetak SKCK setelah pengajuan elektronik?,skck,skck_pengambilan
+SKCK_PENGAMBILAN-14,Tolong pandu saya agar tidak salah ketika mengambil atau mencetak SKCK setelah pengajuan elektronik.,skck,skck_pengambilan
+SKCK_PENGAMBILAN-15,Saya butuh penjelasan praktis tentang mengambil atau mencetak SKCK setelah pengajuan elektronik; bisa dibantu?,skck,skck_pengambilan
+SKCK_PENGAMBILAN-16,Bagaimana memastikan mengambil atau mencetak SKCK setelah pengajuan elektronik dilakukan melalui prosedur resmi?,skck,skck_pengambilan
+SKCK_KENDALA_APLIKASI-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengatasi kendala pada aplikasi layanan SKCK?,skck,skck_kendala_aplikasi
+SKCK_KENDALA_APLIKASI-14,Tolong pandu saya agar tidak salah ketika mengatasi kendala pada aplikasi layanan SKCK.,skck,skck_kendala_aplikasi
+SKCK_KENDALA_APLIKASI-15,Saya butuh penjelasan praktis tentang mengatasi kendala pada aplikasi layanan SKCK; bisa dibantu?,skck,skck_kendala_aplikasi
+SKCK_KENDALA_APLIKASI-16,Bagaimana memastikan mengatasi kendala pada aplikasi layanan SKCK dilakukan melalui prosedur resmi?,skck,skck_kendala_aplikasi
+SKCK_MANUAL-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengajukan SKCK secara manual ketika layanan elektronik resmi dinyatakan tidak berfungsi?,skck,skck_manual
+SKCK_MANUAL-14,Tolong pandu saya agar tidak salah ketika mengajukan SKCK secara manual ketika layanan elektronik resmi dinyatakan tidak berfungsi.,skck,skck_manual
+SKCK_MANUAL-15,Saya butuh penjelasan praktis tentang mengajukan SKCK secara manual ketika layanan elektronik resmi dinyatakan tidak berfungsi; bisa dibantu?,skck,skck_manual
+SKCK_MANUAL-16,Bagaimana memastikan mengajukan SKCK secara manual ketika layanan elektronik resmi dinyatakan tidak berfungsi dilakukan melalui prosedur resmi?,skck,skck_manual
+SKCK_WNA-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengajukan SKCK bagi warga negara asing?,skck,skck_wna
+SKCK_WNA-14,Tolong pandu saya agar tidak salah ketika mengajukan SKCK bagi warga negara asing.,skck,skck_wna
+SKCK_WNA-15,Saya butuh penjelasan praktis tentang mengajukan SKCK bagi warga negara asing; bisa dibantu?,skck,skck_wna
+SKCK_WNA-16,Bagaimana memastikan mengajukan SKCK bagi warga negara asing dilakukan melalui prosedur resmi?,skck,skck_wna
+SKCK_DATA_SALAH-13,Apakah ada ketentuan khusus bagi pemohon yang ingin memperbaiki data permohonan SKCK yang keliru atau ditolak?,skck,skck_data_salah
+SKCK_DATA_SALAH-14,Tolong pandu saya agar tidak salah ketika memperbaiki data permohonan SKCK yang keliru atau ditolak.,skck,skck_data_salah
+SKCK_DATA_SALAH-15,Saya butuh penjelasan praktis tentang memperbaiki data permohonan SKCK yang keliru atau ditolak; bisa dibantu?,skck,skck_data_salah
+SKCK_DATA_SALAH-16,Bagaimana memastikan memperbaiki data permohonan SKCK yang keliru atau ditolak dilakukan melalui prosedur resmi?,skck,skck_data_salah
+SKCK_STATUS_PERMOHONAN-13,Apakah ada ketentuan khusus bagi pemohon yang ingin memeriksa status permohonan SKCK yang belum selesai?,skck,skck_status_permohonan
+SKCK_STATUS_PERMOHONAN-14,Tolong pandu saya agar tidak salah ketika memeriksa status permohonan SKCK yang belum selesai.,skck,skck_status_permohonan
+SKCK_STATUS_PERMOHONAN-15,Saya butuh penjelasan praktis tentang memeriksa status permohonan SKCK yang belum selesai; bisa dibantu?,skck,skck_status_permohonan
+SKCK_STATUS_PERMOHONAN-16,Bagaimana memastikan memeriksa status permohonan SKCK yang belum selesai dilakukan melalui prosedur resmi?,skck,skck_status_permohonan
+HILANG_DOKUMEN-13,Bisa jelaskan alur melaporkan kehilangan dokumen atau barang kepada kepolisian dari awal sampai selesai?,kehilangan,hilang_dokumen
+HILANG_DOKUMEN-14,Dokumen atau informasi apa yang dibutuhkan ketika melaporkan kehilangan dokumen atau barang kepada kepolisian?,kehilangan,hilang_dokumen
+HILANG_DOKUMEN-15,Saya masih bingung soal melaporkan kehilangan dokumen atau barang kepada kepolisian; mohon jelaskan dengan bahasa yang mudah dipahami.,kehilangan,hilang_dokumen
+HILANG_DOKUMEN-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk melaporkan kehilangan dokumen atau barang kepada kepolisian?",kehilangan,hilang_dokumen
+SKTLK_ARTI-13,Apakah ada ketentuan khusus bagi pemohon yang ingin memahami fungsi Surat Keterangan Tanda Lapor Kehilangan atau SKTLK?,kehilangan,sktlk_arti
+SKTLK_ARTI-14,Tolong pandu saya agar tidak salah ketika memahami fungsi Surat Keterangan Tanda Lapor Kehilangan atau SKTLK.,kehilangan,sktlk_arti
+SKTLK_ARTI-15,Saya butuh penjelasan praktis tentang memahami fungsi Surat Keterangan Tanda Lapor Kehilangan atau SKTLK; bisa dibantu?,kehilangan,sktlk_arti
+SKTLK_ARTI-16,Bagaimana memastikan memahami fungsi Surat Keterangan Tanda Lapor Kehilangan atau SKTLK dilakukan melalui prosedur resmi?,kehilangan,sktlk_arti
+HILANG_KTP-13,Bisa jelaskan alur mengurus KTP elektronik yang hilang dari awal sampai selesai?,kehilangan,hilang_ktp
+HILANG_KTP-14,Dokumen atau informasi apa yang dibutuhkan ketika mengurus KTP elektronik yang hilang?,kehilangan,hilang_ktp
+HILANG_KTP-15,Saya masih bingung soal mengurus KTP elektronik yang hilang; mohon jelaskan dengan bahasa yang mudah dipahami.,kehilangan,hilang_ktp
+HILANG_KTP-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk mengurus KTP elektronik yang hilang?",kehilangan,hilang_ktp
+HILANG_SIM-13,Bisa jelaskan alur mengurus penggantian SIM yang hilang dan dokumen pendukungnya dari awal sampai selesai?,kehilangan,hilang_sim
+HILANG_SIM-14,Dokumen atau informasi apa yang dibutuhkan ketika mengurus penggantian SIM yang hilang dan dokumen pendukungnya?,kehilangan,hilang_sim
+HILANG_SIM-15,Saya masih bingung soal mengurus penggantian SIM yang hilang dan dokumen pendukungnya; mohon jelaskan dengan bahasa yang mudah dipahami.,kehilangan,hilang_sim
+HILANG_SIM-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk mengurus penggantian SIM yang hilang dan dokumen pendukungnya?",kehilangan,hilang_sim
+HILANG_STNK_BPKB-13,Bisa jelaskan alur mengurus STNK atau BPKB kendaraan yang hilang dari awal sampai selesai?,kehilangan,hilang_stnk_bpkb
+HILANG_STNK_BPKB-14,Dokumen atau informasi apa yang dibutuhkan ketika mengurus STNK atau BPKB kendaraan yang hilang?,kehilangan,hilang_stnk_bpkb
+HILANG_STNK_BPKB-15,Saya masih bingung soal mengurus STNK atau BPKB kendaraan yang hilang; mohon jelaskan dengan bahasa yang mudah dipahami.,kehilangan,hilang_stnk_bpkb
+HILANG_STNK_BPKB-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk mengurus STNK atau BPKB kendaraan yang hilang?",kehilangan,hilang_stnk_bpkb
+HILANG_ATM-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengamankan rekening ketika kartu ATM atau kartu bank hilang?,kehilangan,hilang_atm
+HILANG_ATM-14,Tolong pandu saya agar tidak salah ketika mengamankan rekening ketika kartu ATM atau kartu bank hilang.,kehilangan,hilang_atm
+HILANG_ATM-15,Saya butuh penjelasan praktis tentang mengamankan rekening ketika kartu ATM atau kartu bank hilang; bisa dibantu?,kehilangan,hilang_atm
+HILANG_ATM-16,Bagaimana memastikan mengamankan rekening ketika kartu ATM atau kartu bank hilang dilakukan melalui prosedur resmi?,kehilangan,hilang_atm
+HILANG_HP-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengamankan data dan melaporkan ponsel yang hilang?,kehilangan,hilang_hp
+HILANG_HP-14,Tolong pandu saya agar tidak salah ketika mengamankan data dan melaporkan ponsel yang hilang.,kehilangan,hilang_hp
+HILANG_HP-15,Saya butuh penjelasan praktis tentang mengamankan data dan melaporkan ponsel yang hilang; bisa dibantu?,kehilangan,hilang_hp
+HILANG_HP-16,Bagaimana memastikan mengamankan data dan melaporkan ponsel yang hilang dilakukan melalui prosedur resmi?,kehilangan,hilang_hp
+HILANG_DICURI-13,Apakah ada ketentuan khusus bagi pemohon yang ingin membedakan laporan kehilangan biasa dengan kejadian pencurian?,kehilangan,hilang_dicuri
+HILANG_DICURI-14,Tolong pandu saya agar tidak salah ketika membedakan laporan kehilangan biasa dengan kejadian pencurian.,kehilangan,hilang_dicuri
+HILANG_DICURI-15,Saya butuh penjelasan praktis tentang membedakan laporan kehilangan biasa dengan kejadian pencurian; bisa dibantu?,kehilangan,hilang_dicuri
+HILANG_DICURI-16,Bagaimana memastikan membedakan laporan kehilangan biasa dengan kejadian pencurian dilakukan melalui prosedur resmi?,kehilangan,hilang_dicuri
+HILANG_BUKTI-13,Apakah ada ketentuan khusus bagi pemohon yang ingin menyiapkan keterangan dan bukti saat melapor kehilangan?,kehilangan,hilang_bukti
+HILANG_BUKTI-14,Tolong pandu saya agar tidak salah ketika menyiapkan keterangan dan bukti saat melapor kehilangan.,kehilangan,hilang_bukti
+HILANG_BUKTI-15,Saya butuh penjelasan praktis tentang menyiapkan keterangan dan bukti saat melapor kehilangan; bisa dibantu?,kehilangan,hilang_bukti
+HILANG_BUKTI-16,Bagaimana memastikan menyiapkan keterangan dan bukti saat melapor kehilangan dilakukan melalui prosedur resmi?,kehilangan,hilang_bukti
+FORM_KEHILANGAN-13,Apakah ada ketentuan khusus bagi pemohon yang ingin menggunakan formulir informasi kehilangan pada website prototype?,kehilangan,form_kehilangan
+FORM_KEHILANGAN-14,Tolong pandu saya agar tidak salah ketika menggunakan formulir informasi kehilangan pada website prototype.,kehilangan,form_kehilangan
+FORM_KEHILANGAN-15,Saya butuh penjelasan praktis tentang menggunakan formulir informasi kehilangan pada website prototype; bisa dibantu?,kehilangan,form_kehilangan
+FORM_KEHILANGAN-16,Bagaimana memastikan menggunakan formulir informasi kehilangan pada website prototype dilakukan melalui prosedur resmi?,kehilangan,form_kehilangan
+HILANG_24_JAM-13,Apakah ada ketentuan khusus bagi pemohon yang ingin menyampaikan kebutuhan laporan kehilangan di luar jam loket?,kehilangan,hilang_24_jam
+HILANG_24_JAM-14,Tolong pandu saya agar tidak salah ketika menyampaikan kebutuhan laporan kehilangan di luar jam loket.,kehilangan,hilang_24_jam
+HILANG_24_JAM-15,Saya butuh penjelasan praktis tentang menyampaikan kebutuhan laporan kehilangan di luar jam loket; bisa dibantu?,kehilangan,hilang_24_jam
+HILANG_24_JAM-16,Bagaimana memastikan menyampaikan kebutuhan laporan kehilangan di luar jam loket dilakukan melalui prosedur resmi?,kehilangan,hilang_24_jam
+HILANG_DITEMUKAN-13,Apakah ada ketentuan khusus bagi pemohon yang ingin menyerahkan barang atau dokumen yang ditemukan kepada pihak berwenang?,kehilangan,hilang_ditemukan
+HILANG_DITEMUKAN-14,Tolong pandu saya agar tidak salah ketika menyerahkan barang atau dokumen yang ditemukan kepada pihak berwenang.,kehilangan,hilang_ditemukan
+HILANG_DITEMUKAN-15,Saya butuh penjelasan praktis tentang menyerahkan barang atau dokumen yang ditemukan kepada pihak berwenang; bisa dibantu?,kehilangan,hilang_ditemukan
+HILANG_DITEMUKAN-16,Bagaimana memastikan menyerahkan barang atau dokumen yang ditemukan kepada pihak berwenang dilakukan melalui prosedur resmi?,kehilangan,hilang_ditemukan
+HILANG_LUAR_DAERAH-13,Apakah ada ketentuan khusus bagi pemohon yang ingin melaporkan kehilangan yang terjadi di luar daerah domisili?,kehilangan,hilang_luar_daerah
+HILANG_LUAR_DAERAH-14,Tolong pandu saya agar tidak salah ketika melaporkan kehilangan yang terjadi di luar daerah domisili.,kehilangan,hilang_luar_daerah
+HILANG_LUAR_DAERAH-15,Saya butuh penjelasan praktis tentang melaporkan kehilangan yang terjadi di luar daerah domisili; bisa dibantu?,kehilangan,hilang_luar_daerah
+HILANG_LUAR_DAERAH-16,Bagaimana memastikan melaporkan kehilangan yang terjadi di luar daerah domisili dilakukan melalui prosedur resmi?,kehilangan,hilang_luar_daerah
+DUMAS_PENGERTIAN-13,Apakah ada ketentuan khusus bagi pemohon yang ingin memahami jenis masalah yang termasuk Pengaduan Masyarakat atau Dumas?,pengaduan,dumas_pengertian
+DUMAS_PENGERTIAN-14,Tolong pandu saya agar tidak salah ketika memahami jenis masalah yang termasuk Pengaduan Masyarakat atau Dumas.,pengaduan,dumas_pengertian
+DUMAS_PENGERTIAN-15,Saya butuh penjelasan praktis tentang memahami jenis masalah yang termasuk Pengaduan Masyarakat atau Dumas; bisa dibantu?,pengaduan,dumas_pengertian
+DUMAS_PENGERTIAN-16,Bagaimana memastikan memahami jenis masalah yang termasuk Pengaduan Masyarakat atau Dumas dilakukan melalui prosedur resmi?,pengaduan,dumas_pengertian
+DUMAS_VS_SPKT-13,Bisa jelaskan alur menentukan apakah masalah harus disampaikan melalui Dumas atau SPKT dari awal sampai selesai?,pengaduan,dumas_vs_spkt
+DUMAS_VS_SPKT-14,Dokumen atau informasi apa yang dibutuhkan ketika menentukan apakah masalah harus disampaikan melalui Dumas atau SPKT?,pengaduan,dumas_vs_spkt
+DUMAS_VS_SPKT-15,Saya masih bingung soal menentukan apakah masalah harus disampaikan melalui Dumas atau SPKT; mohon jelaskan dengan bahasa yang mudah dipahami.,pengaduan,dumas_vs_spkt
+DUMAS_VS_SPKT-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk menentukan apakah masalah harus disampaikan melalui Dumas atau SPKT?",pengaduan,dumas_vs_spkt
+DUMAS_ONLINE-13,Bisa jelaskan alur mengirim pengaduan melalui kanal Dumas resmi Polri dari awal sampai selesai?,pengaduan,dumas_online
+DUMAS_ONLINE-14,Dokumen atau informasi apa yang dibutuhkan ketika mengirim pengaduan melalui kanal Dumas resmi Polri?,pengaduan,dumas_online
+DUMAS_ONLINE-15,Saya masih bingung soal mengirim pengaduan melalui kanal Dumas resmi Polri; mohon jelaskan dengan bahasa yang mudah dipahami.,pengaduan,dumas_online
+DUMAS_ONLINE-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk mengirim pengaduan melalui kanal Dumas resmi Polri?",pengaduan,dumas_online
+DUMAS_KRONOLOGI-13,Apakah ada ketentuan khusus bagi pemohon yang ingin menyusun kronologi pengaduan secara jelas dan runtut?,pengaduan,dumas_kronologi
+DUMAS_KRONOLOGI-14,Tolong pandu saya agar tidak salah ketika menyusun kronologi pengaduan secara jelas dan runtut.,pengaduan,dumas_kronologi
+DUMAS_KRONOLOGI-15,Saya butuh penjelasan praktis tentang menyusun kronologi pengaduan secara jelas dan runtut; bisa dibantu?,pengaduan,dumas_kronologi
+DUMAS_KRONOLOGI-16,Bagaimana memastikan menyusun kronologi pengaduan secara jelas dan runtut dilakukan melalui prosedur resmi?,pengaduan,dumas_kronologi
+DUMAS_BUKTI-13,Apakah ada ketentuan khusus bagi pemohon yang ingin menyiapkan bukti pendukung untuk pengaduan masyarakat?,pengaduan,dumas_bukti
+DUMAS_BUKTI-14,Tolong pandu saya agar tidak salah ketika menyiapkan bukti pendukung untuk pengaduan masyarakat.,pengaduan,dumas_bukti
+DUMAS_BUKTI-15,Saya butuh penjelasan praktis tentang menyiapkan bukti pendukung untuk pengaduan masyarakat; bisa dibantu?,pengaduan,dumas_bukti
+DUMAS_BUKTI-16,Bagaimana memastikan menyiapkan bukti pendukung untuk pengaduan masyarakat dilakukan melalui prosedur resmi?,pengaduan,dumas_bukti
+DUMAS_PERSONEL-13,Bisa jelaskan alur mengadukan dugaan pelanggaran atau perilaku anggota Polri dari awal sampai selesai?,pengaduan,dumas_personel
+DUMAS_PERSONEL-14,Dokumen atau informasi apa yang dibutuhkan ketika mengadukan dugaan pelanggaran atau perilaku anggota Polri?,pengaduan,dumas_personel
+DUMAS_PERSONEL-15,Saya masih bingung soal mengadukan dugaan pelanggaran atau perilaku anggota Polri; mohon jelaskan dengan bahasa yang mudah dipahami.,pengaduan,dumas_personel
+DUMAS_PERSONEL-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk mengadukan dugaan pelanggaran atau perilaku anggota Polri?",pengaduan,dumas_personel
+DUMAS_STATUS-13,Apakah ada ketentuan khusus bagi pemohon yang ingin memeriksa perkembangan tindak lanjut pengaduan Dumas?,pengaduan,dumas_status
+DUMAS_STATUS-14,Tolong pandu saya agar tidak salah ketika memeriksa perkembangan tindak lanjut pengaduan Dumas.,pengaduan,dumas_status
+DUMAS_STATUS-15,Saya butuh penjelasan praktis tentang memeriksa perkembangan tindak lanjut pengaduan Dumas; bisa dibantu?,pengaduan,dumas_status
+DUMAS_STATUS-16,Bagaimana memastikan memeriksa perkembangan tindak lanjut pengaduan Dumas dilakukan melalui prosedur resmi?,pengaduan,dumas_status
+DUMAS_ANONIM-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengetahui ketentuan identitas dan kerahasiaan pelapor Dumas?,pengaduan,dumas_anonim
+DUMAS_ANONIM-14,Tolong pandu saya agar tidak salah ketika mengetahui ketentuan identitas dan kerahasiaan pelapor Dumas.,pengaduan,dumas_anonim
+DUMAS_ANONIM-15,Saya butuh penjelasan praktis tentang mengetahui ketentuan identitas dan kerahasiaan pelapor Dumas; bisa dibantu?,pengaduan,dumas_anonim
+DUMAS_ANONIM-16,Bagaimana memastikan mengetahui ketentuan identitas dan kerahasiaan pelapor Dumas dilakukan melalui prosedur resmi?,pengaduan,dumas_anonim
+DUMAS_JAM-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengetahui jam penerimaan pengaduan masyarakat di Polsek?,pengaduan,dumas_jam
+DUMAS_JAM-14,Tolong pandu saya agar tidak salah ketika mengetahui jam penerimaan pengaduan masyarakat di Polsek.,pengaduan,dumas_jam
+DUMAS_JAM-15,Saya butuh penjelasan praktis tentang mengetahui jam penerimaan pengaduan masyarakat di Polsek; bisa dibantu?,pengaduan,dumas_jam
+DUMAS_JAM-16,Bagaimana memastikan mengetahui jam penerimaan pengaduan masyarakat di Polsek dilakukan melalui prosedur resmi?,pengaduan,dumas_jam
+DUMAS_DARURAT-13,Apakah ada ketentuan khusus bagi pemohon yang ingin meminta bantuan ketika masalah yang dilaporkan bersifat darurat?,pengaduan,dumas_darurat
+DUMAS_DARURAT-14,Tolong pandu saya agar tidak salah ketika meminta bantuan ketika masalah yang dilaporkan bersifat darurat.,pengaduan,dumas_darurat
+DUMAS_DARURAT-15,Saya butuh penjelasan praktis tentang meminta bantuan ketika masalah yang dilaporkan bersifat darurat; bisa dibantu?,pengaduan,dumas_darurat
+DUMAS_DARURAT-16,Bagaimana memastikan meminta bantuan ketika masalah yang dilaporkan bersifat darurat dilakukan melalui prosedur resmi?,pengaduan,dumas_darurat
+DUMAS_FORM_PROTOTYPE-13,Apakah ada ketentuan khusus bagi pemohon yang ingin memahami status Google Form pengaduan pada website prototype?,pengaduan,dumas_form_prototype
+DUMAS_FORM_PROTOTYPE-14,Tolong pandu saya agar tidak salah ketika memahami status Google Form pengaduan pada website prototype.,pengaduan,dumas_form_prototype
+DUMAS_FORM_PROTOTYPE-15,Saya butuh penjelasan praktis tentang memahami status Google Form pengaduan pada website prototype; bisa dibantu?,pengaduan,dumas_form_prototype
+DUMAS_FORM_PROTOTYPE-16,Bagaimana memastikan memahami status Google Form pengaduan pada website prototype dilakukan melalui prosedur resmi?,pengaduan,dumas_form_prototype
+DUMAS_PUNGLI-13,Apakah ada ketentuan khusus bagi pemohon yang ingin melaporkan dugaan pungutan liar atau pungutan tidak sesuai ketentuan?,pengaduan,dumas_pungli
+DUMAS_PUNGLI-14,Tolong pandu saya agar tidak salah ketika melaporkan dugaan pungutan liar atau pungutan tidak sesuai ketentuan.,pengaduan,dumas_pungli
+DUMAS_PUNGLI-15,Saya butuh penjelasan praktis tentang melaporkan dugaan pungutan liar atau pungutan tidak sesuai ketentuan; bisa dibantu?,pengaduan,dumas_pungli
+DUMAS_PUNGLI-16,Bagaimana memastikan melaporkan dugaan pungutan liar atau pungutan tidak sesuai ketentuan dilakukan melalui prosedur resmi?,pengaduan,dumas_pungli
+DUMAS_PROSES_HUKUM-13,Apakah ada ketentuan khusus bagi pemohon yang ingin menyampaikan keluhan tentang penanganan laporan atau proses penegakan hukum?,pengaduan,dumas_proses_hukum
+DUMAS_PROSES_HUKUM-14,Tolong pandu saya agar tidak salah ketika menyampaikan keluhan tentang penanganan laporan atau proses penegakan hukum.,pengaduan,dumas_proses_hukum
+DUMAS_PROSES_HUKUM-15,Saya butuh penjelasan praktis tentang menyampaikan keluhan tentang penanganan laporan atau proses penegakan hukum; bisa dibantu?,pengaduan,dumas_proses_hukum
+DUMAS_PROSES_HUKUM-16,Bagaimana memastikan menyampaikan keluhan tentang penanganan laporan atau proses penegakan hukum dilakukan melalui prosedur resmi?,pengaduan,dumas_proses_hukum
+JAM_SIM-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengetahui jam layanan terkait SIM di Polsek 2x11 Enam Lingkung?,jam_operasional,jam_sim
+JAM_SIM-14,Tolong pandu saya agar tidak salah ketika mengetahui jam layanan terkait SIM di Polsek 2x11 Enam Lingkung.,jam_operasional,jam_sim
+JAM_SIM-15,Saya butuh penjelasan praktis tentang mengetahui jam layanan terkait SIM di Polsek 2x11 Enam Lingkung; bisa dibantu?,jam_operasional,jam_sim
+JAM_SIM-16,Bagaimana memastikan mengetahui jam layanan terkait SIM di Polsek 2x11 Enam Lingkung dilakukan melalui prosedur resmi?,jam_operasional,jam_sim
+JAM_SKCK-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengetahui jam layanan SKCK di Polsek 2x11 Enam Lingkung?,jam_operasional,jam_skck
+JAM_SKCK-14,Tolong pandu saya agar tidak salah ketika mengetahui jam layanan SKCK di Polsek 2x11 Enam Lingkung.,jam_operasional,jam_skck
+JAM_SKCK-15,Saya butuh penjelasan praktis tentang mengetahui jam layanan SKCK di Polsek 2x11 Enam Lingkung; bisa dibantu?,jam_operasional,jam_skck
+JAM_SKCK-16,Bagaimana memastikan mengetahui jam layanan SKCK di Polsek 2x11 Enam Lingkung dilakukan melalui prosedur resmi?,jam_operasional,jam_skck
+JAM_PENGADUAN-13,Bisa jelaskan alur mengetahui jam penerimaan pengaduan masyarakat yang diinformasikan 24 jam dari awal sampai selesai?,jam_operasional,jam_pengaduan
+JAM_PENGADUAN-14,Dokumen atau informasi apa yang dibutuhkan ketika mengetahui jam penerimaan pengaduan masyarakat yang diinformasikan 24 jam?,jam_operasional,jam_pengaduan
+JAM_PENGADUAN-15,Saya masih bingung soal mengetahui jam penerimaan pengaduan masyarakat yang diinformasikan 24 jam; mohon jelaskan dengan bahasa yang mudah dipahami.,jam_operasional,jam_pengaduan
+JAM_PENGADUAN-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk mengetahui jam penerimaan pengaduan masyarakat yang diinformasikan 24 jam?",jam_operasional,jam_pengaduan
+JAM_KANTOR-13,Apakah ada ketentuan khusus bagi pemohon yang ingin menemukan alamat kantor Polsek 2x11 Enam Lingkung?,jam_operasional,jam_kantor
+JAM_KANTOR-14,Tolong pandu saya agar tidak salah ketika menemukan alamat kantor Polsek 2x11 Enam Lingkung.,jam_operasional,jam_kantor
+JAM_KANTOR-15,Saya butuh penjelasan praktis tentang menemukan alamat kantor Polsek 2x11 Enam Lingkung; bisa dibantu?,jam_operasional,jam_kantor
+JAM_KANTOR-16,Bagaimana memastikan menemukan alamat kantor Polsek 2x11 Enam Lingkung dilakukan melalui prosedur resmi?,jam_operasional,jam_kantor
+JAM_KONTAK-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengetahui nomor kontak resmi kantor Polsek 2x11 Enam Lingkung?,jam_operasional,jam_kontak
+JAM_KONTAK-14,Tolong pandu saya agar tidak salah ketika mengetahui nomor kontak resmi kantor Polsek 2x11 Enam Lingkung.,jam_operasional,jam_kontak
+JAM_KONTAK-15,Saya butuh penjelasan praktis tentang mengetahui nomor kontak resmi kantor Polsek 2x11 Enam Lingkung; bisa dibantu?,jam_operasional,jam_kontak
+JAM_KONTAK-16,Bagaimana memastikan mengetahui nomor kontak resmi kantor Polsek 2x11 Enam Lingkung dilakukan melalui prosedur resmi?,jam_operasional,jam_kontak
+JAM_HARI_LIBUR-13,Apakah ada ketentuan khusus bagi pemohon yang ingin memastikan layanan buka pada akhir pekan atau hari libur?,jam_operasional,jam_hari_libur
+JAM_HARI_LIBUR-14,Tolong pandu saya agar tidak salah ketika memastikan layanan buka pada akhir pekan atau hari libur.,jam_operasional,jam_hari_libur
+JAM_HARI_LIBUR-15,Saya butuh penjelasan praktis tentang memastikan layanan buka pada akhir pekan atau hari libur; bisa dibantu?,jam_operasional,jam_hari_libur
+JAM_HARI_LIBUR-16,Bagaimana memastikan memastikan layanan buka pada akhir pekan atau hari libur dilakukan melalui prosedur resmi?,jam_operasional,jam_hari_libur
+JAM_SATPAS-13,Bisa jelaskan alur mengetahui apakah pembuatan SIM dilakukan di Polsek atau SATPAS dari awal sampai selesai?,jam_operasional,jam_satpas
+JAM_SATPAS-14,Dokumen atau informasi apa yang dibutuhkan ketika mengetahui apakah pembuatan SIM dilakukan di Polsek atau SATPAS?,jam_operasional,jam_satpas
+JAM_SATPAS-15,Saya masih bingung soal mengetahui apakah pembuatan SIM dilakukan di Polsek atau SATPAS; mohon jelaskan dengan bahasa yang mudah dipahami.,jam_operasional,jam_satpas
+JAM_SATPAS-16,"Sebelum datang ke kantor, apa yang perlu saya ketahui untuk mengetahui apakah pembuatan SIM dilakukan di Polsek atau SATPAS?",jam_operasional,jam_satpas
+JAM_SUPERAPP-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mengakses layanan digital Polri di luar jam loket?,jam_operasional,jam_superapp
+JAM_SUPERAPP-14,Tolong pandu saya agar tidak salah ketika mengakses layanan digital Polri di luar jam loket.,jam_operasional,jam_superapp
+JAM_SUPERAPP-15,Saya butuh penjelasan praktis tentang mengakses layanan digital Polri di luar jam loket; bisa dibantu?,jam_operasional,jam_superapp
+JAM_SUPERAPP-16,Bagaimana memastikan mengakses layanan digital Polri di luar jam loket dilakukan melalui prosedur resmi?,jam_operasional,jam_superapp
+JAM_DARURAT-13,Apakah ada ketentuan khusus bagi pemohon yang ingin menghubungi kepolisian ketika membutuhkan bantuan darurat?,jam_operasional,jam_darurat
+JAM_DARURAT-14,Tolong pandu saya agar tidak salah ketika menghubungi kepolisian ketika membutuhkan bantuan darurat.,jam_operasional,jam_darurat
+JAM_DARURAT-15,Saya butuh penjelasan praktis tentang menghubungi kepolisian ketika membutuhkan bantuan darurat; bisa dibantu?,jam_operasional,jam_darurat
+JAM_DARURAT-16,Bagaimana memastikan menghubungi kepolisian ketika membutuhkan bantuan darurat dilakukan melalui prosedur resmi?,jam_operasional,jam_darurat
+JAM_PETA-13,Apakah ada ketentuan khusus bagi pemohon yang ingin mencari lokasi kantor Polsek melalui aplikasi peta digital?,jam_operasional,jam_peta
+JAM_PETA-14,Tolong pandu saya agar tidak salah ketika mencari lokasi kantor Polsek melalui aplikasi peta digital.,jam_operasional,jam_peta
+JAM_PETA-15,Saya butuh penjelasan praktis tentang mencari lokasi kantor Polsek melalui aplikasi peta digital; bisa dibantu?,jam_operasional,jam_peta
+JAM_PETA-16,Bagaimana memastikan mencari lokasi kantor Polsek melalui aplikasi peta digital dilakukan melalui prosedur resmi?,jam_operasional,jam_peta
+JAM_DI_LUAR_JAM-13,Apakah ada ketentuan khusus bagi pemohon yang ingin menentukan langkah ketika datang setelah jam layanan SIM atau SKCK?,jam_operasional,jam_di_luar_jam
+JAM_DI_LUAR_JAM-14,Tolong pandu saya agar tidak salah ketika menentukan langkah ketika datang setelah jam layanan SIM atau SKCK.,jam_operasional,jam_di_luar_jam
+JAM_DI_LUAR_JAM-15,Saya butuh penjelasan praktis tentang menentukan langkah ketika datang setelah jam layanan SIM atau SKCK; bisa dibantu?,jam_operasional,jam_di_luar_jam
+JAM_DI_LUAR_JAM-16,Bagaimana memastikan menentukan langkah ketika datang setelah jam layanan SIM atau SKCK dilakukan melalui prosedur resmi?,jam_operasional,jam_di_luar_jam
+JAM_24_JAM_VS_LOKET-13,Apakah ada ketentuan khusus bagi pemohon yang ingin membedakan layanan pengaduan 24 jam dengan jam loket administrasi?,jam_operasional,jam_24_jam_vs_loket
+JAM_24_JAM_VS_LOKET-14,Tolong pandu saya agar tidak salah ketika membedakan layanan pengaduan 24 jam dengan jam loket administrasi.,jam_operasional,jam_24_jam_vs_loket
+JAM_24_JAM_VS_LOKET-15,Saya butuh penjelasan praktis tentang membedakan layanan pengaduan 24 jam dengan jam loket administrasi; bisa dibantu?,jam_operasional,jam_24_jam_vs_loket
+JAM_24_JAM_VS_LOKET-16,Bagaimana memastikan membedakan layanan pengaduan 24 jam dengan jam loket administrasi dilakukan melalui prosedur resmi?,jam_operasional,jam_24_jam_vs_loket
+JAM_LOKASI_LAYANAN-13,Apakah ada ketentuan khusus bagi pemohon yang ingin memastikan apakah jenis layanan tersedia di Polsek atau unit lain?,jam_operasional,jam_lokasi_layanan
+JAM_LOKASI_LAYANAN-14,Tolong pandu saya agar tidak salah ketika memastikan apakah jenis layanan tersedia di Polsek atau unit lain.,jam_operasional,jam_lokasi_layanan
+JAM_LOKASI_LAYANAN-15,Saya butuh penjelasan praktis tentang memastikan apakah jenis layanan tersedia di Polsek atau unit lain; bisa dibantu?,jam_operasional,jam_lokasi_layanan
+JAM_LOKASI_LAYANAN-16,Bagaimana memastikan memastikan apakah jenis layanan tersedia di Polsek atau unit lain dilakukan melalui prosedur resmi?,jam_operasional,jam_lokasi_layanan

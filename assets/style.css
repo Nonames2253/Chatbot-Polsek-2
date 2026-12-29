@@ -1,0 +1,49 @@
+html, body, [class*="css"] { font-family: Arial, Helvetica, sans-serif; }
+.stApp { background: #f5f7fa; }
+.block-container { max-width: 1180px; padding-top: 2.2rem; padding-bottom: 2rem; }
+.site-header { display:flex; align-items:center; gap:14px; margin-bottom:22px; }
+.brand-mark { width:54px; height:54px; flex:0 0 54px; border-radius:14px; background:#16365c; color:white; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:800; letter-spacing:1px; }
+.brand-title { font-size:18px; font-weight:750; color:#18324f; }
+.brand-subtitle { color:#687789; font-size:13px; margin-top:3px; }
+.hero { background:#173b63; color:white; padding:42px; border-radius:18px; margin-bottom:30px; }
+.hero-eyebrow,.eyebrow { font-size:11px; font-weight:800; letter-spacing:1.7px; margin-bottom:10px; }
+.hero h1 { color:white; font-size:clamp(28px,4vw,42px); margin:0 0 12px; line-height:1.15; }
+.hero p { max-width:760px; color:#e3ebf4; font-size:16px; line-height:1.65; }
+.hero-note { margin-top:18px; color:#d4e0ed; font-size:12px; }
+.service-card,.info-panel { background:white; border:1px solid #e2e8f0; border-radius:14px; padding:22px; min-height:175px; margin-bottom:10px; }
+.service-icon { font-size:25px; margin-bottom:12px; }
+.service-card h3,.info-panel h3 { color:#173b63; margin:0 0 8px; font-size:18px; }
+.service-card p,.info-panel p { color:#586779; font-size:14px; line-height:1.6; }
+.page-heading { margin-bottom:20px; }
+.page-heading h1 { color:#173b63; margin:0 0 8px; font-size:clamp(27px,4vw,36px); }
+.page-heading p { color:#64748b; margin-top:0; }
+.notice { background:#fff8e8; border-left:4px solid #d89a27; color:#5d4a27; border-radius:8px; padding:16px 18px; margin-top:22px; line-height:1.6; font-size:13px; }
+.footer { border-top:1px solid #dce3eb; margin-top:35px; padding-top:16px; color:#788697; text-align:center; font-size:12px; }
+@media (max-width:640px) { .block-container { padding-left:1rem; padding-right:1rem; padding-top:3.5rem !important; } .site-header { margin-top:.4rem; } .hero { padding:25px 20px; border-radius:14px; } .hero p { font-size:14px; } .brand-title { font-size:16px; } .service-card,.info-panel { min-height:auto; padding:18px; } h1 { line-height:1.2; } .stButton button,.stLinkButton a { width:100%; } }
+
+
+/* Chat interface: WhatsApp / ChatGPT-like right-left bubbles */
+.chat-page-heading { margin-bottom: 1.2rem; }
+.chat-page-heading h1 { color:#173b63; margin:.1rem 0 .45rem; font-size:clamp(27px,4vw,36px); }
+.chat-page-heading p { color:#66758a; margin:0; line-height:1.55; }
+.chat-eyebrow { color:#63758a; font-size:11px; letter-spacing:1.5px; font-weight:800; margin-bottom:7px; }
+.chat-row { display:flex; align-items:flex-end; gap:9px; width:100%; margin:13px 0; }
+.chat-row-user { justify-content:flex-end; }
+.chat-row-assistant { justify-content:flex-start; }
+.chat-avatar { flex:0 0 34px; width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; background:#e7edf4; font-size:16px; }
+.chat-row-user .chat-avatar { order:2; background:#d7f5d1; }
+.chat-bubble { max-width:min(80%,780px); padding:13px 16px 11px; border-radius:17px; box-shadow:0 1px 2px rgba(20,38,58,.06); overflow-wrap:anywhere; }
+.chat-bubble-assistant { background:#ffffff; color:#24364b; border:1px solid #e4eaf1; border-bottom-left-radius:5px; }
+.chat-bubble-user { background:#d9fdd3; color:#183b2c; border:1px solid #c6edc0; border-bottom-right-radius:5px; }
+.chat-author { font-size:11px; font-weight:800; margin-bottom:5px; opacity:.75; }
+.chat-body { font-size:14px; line-height:1.68; white-space:normal; }
+.chat-body strong { font-weight:800; }
+.chat-action-row { margin-left:44px; margin-top:-5px; margin-bottom:8px; }
+[data-testid="stChatInput"] { padding-top:7px; }
+@media (max-width:700px) {
+  .chat-row { gap:6px; margin:10px 0; }
+  .chat-avatar { width:29px; height:29px; flex-basis:29px; font-size:14px; }
+  .chat-bubble { max-width:calc(100% - 37px); padding:11px 12px 10px; border-radius:15px; }
+  .chat-body { font-size:13.5px; line-height:1.62; }
+  .chat-action-row { margin-left:35px; }
+}

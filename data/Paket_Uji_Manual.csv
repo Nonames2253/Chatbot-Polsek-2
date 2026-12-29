@@ -1,0 +1,16 @@
+﻿ID,Pertanyaan,Intent,Subtopik_Diharapkan,Catatan
+SIM-EXT-001,"SIM saya mati kemarin, apakah masih bisa diperpanjang lewat aplikasi?",sim,sim_masa_berlaku,Probe manual tambahan; tidak masuk training atau bank jawaban.
+SIM-EXT-002,Saya ingin daftar SIM baru dari HP. Ujian praktiknya dilakukan di mana?,sim,sim_baru_online,Probe manual tambahan; tidak masuk training atau bank jawaban.
+SIM-EXT-003,"Kalau gagal ujian praktik SIM, apakah bisa mengulang?",sim,sim_tidak_lulus,Probe manual tambahan; tidak masuk training atau bank jawaban.
+SKCK-EXT-001,Saya butuh SKCK untuk melamar kerja. Bagaimana mulai mengurusnya dari HP?,skck,skck_online_superapp,Probe manual tambahan; tidak masuk training atau bank jawaban.
+SKCK-EXT-002,BPJS saya sedang tidak aktif. Apa pengaruhnya pada pengajuan SKCK?,skck,skck_jkn,Probe manual tambahan; tidak masuk training atau bank jawaban.
+SKCK-EXT-003,Foto SKCK WNI harus berlatar warna apa?,skck,skck_foto_dokumen,Probe manual tambahan; tidak masuk training atau bank jawaban.
+LOSS-EXT-001,"KTP saya hilang, apakah harus minta surat dari polisi dulu sebelum ke Dukcapil?",kehilangan,hilang_ktp,Probe manual tambahan; tidak masuk training atau bank jawaban.
+LOSS-EXT-002,Tas saya dicuri di jalan. Apakah cukup mengisi formulir kehilangan?,kehilangan,hilang_dicuri,Probe manual tambahan; tidak masuk training atau bank jawaban.
+LOSS-EXT-003,"Kartu ATM saya hilang, apa yang perlu dilakukan paling awal?",kehilangan,hilang_atm,Probe manual tambahan; tidak masuk training atau bank jawaban.
+DUMAS-EXT-001,Saya mau mengadukan perilaku petugas kepolisian. Lewat kanal apa?,pengaduan,dumas_personel,Probe manual tambahan; tidak masuk training atau bank jawaban.
+DUMAS-EXT-002,Saya ditipu orang melalui transfer. Apakah ini masuk Dumas?,pengaduan,dumas_vs_spkt,Probe manual tambahan; tidak masuk training atau bank jawaban.
+DUMAS-EXT-003,Form Google di website apakah sama dengan laporan Dumas resmi?,pengaduan,dumas_form_prototype,Probe manual tambahan; tidak masuk training atau bank jawaban.
+HOURS-EXT-001,Apakah pengaduan bisa diterima kalau saya datang tengah malam?,jam_operasional,jam_pengaduan,Probe manual tambahan; tidak masuk training atau bank jawaban.
+HOURS-EXT-002,"Saya mau mengurus SIM, apakah loketnya ada di Polsek atau harus ke Satpas?",jam_operasional,jam_satpas,Probe manual tambahan; tidak masuk training atau bank jawaban.
+HOURS-EXT-003,Alamat Polsek 2x11 Enam Lingkung yang benar di mana?,jam_operasional,jam_kantor,Probe manual tambahan; tidak masuk training atau bank jawaban.
