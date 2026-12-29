@@ -32,7 +32,7 @@ DATASET_LABEL = "Opsi 1 • 200 pertanyaan" if "OPSI2" == "OPSI1" else "Opsi 2 �
 if "chat_history" not in st.session_state:
     st.session_state.chat_history = [{
         "role": "assistant",
-        "content": f"Halo! 👋 Saya chatbot informasi Polsek 2x11 Enam Lingkung. Saya menggunakan {DATASET_LABEL}. Silakan tanyakan kebutuhan Anda tentang SIM, SKCK, kehilangan, pengaduan, atau jam pelayanan."
+        "content": f"Halo! 👋 Saya chatbot informasi Polsek 2x11 Enam Lingkung. Silakan tanyakan kebutuhan Anda tentang SIM, SKCK, kehilangan, pengaduan, atau jam pelayanan."
     }]
 
 with st.sidebar:
